@@ -30,7 +30,7 @@
 ### Сборка с CMake
 
 ```bash
-git clone https://github.com/ваш-логин/calculator.git
+git clone https://github.com/dallapolik/calculator.git
 cd calculator
 
 mkdir build && cd build
